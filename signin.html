@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In or Create Account — ShopSphere</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white">
+  <main class="auth-page">
+    <a href="index.html" class="auth-logo">shop<span>sphere</span>.in</a>
+
+    <div class="auth-card">
+      <!-- Pure CSS Tab Toggle -->
+      <input type="radio" name="auth-tab" id="tab-signin" class="filter-radio" checked>
+      <input type="radio" name="auth-tab" id="tab-signup" class="filter-radio">
+
+      <div class="auth-tabs" role="tablist">
+        <label for="tab-signin" class="auth-tab-label" role="tab">Sign in</label>
+        <label for="tab-signup" class="auth-tab-label" role="tab">Create account</label>
+      </div>
+
+      <!-- Sign In Form -->
+      <form class="auth-form form-signin" action="index.html" method="get">
+        <h1 style="font-size:1.45rem; font-weight:500; margin-bottom:14px;">Sign in</h1>
+        <div class="form-group">
+          <label for="si-email">Email or mobile phone number</label>
+          <input id="si-email" type="email" class="form-control" placeholder="student@university.edu" required>
+        </div>
+        <div class="form-group">
+          <label for="si-pass">Password</label>
+          <input id="si-pass" type="password" class="form-control" placeholder="Enter password" minlength="6" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top:8px;">Sign in</button>
+
+        <p class="auth-note">By continuing, you agree to ShopSphere's demo Conditions of Use and Privacy Notice.</p>
+
+        <details style="margin-top:12px; font-size:0.82rem;">
+          <summary style="cursor:pointer; color:#007185;">Need help?</summary>
+          <ul style="list-style:none; padding:8px 0 0 12px; display:flex; flex-direction:column; gap:5px;">
+            <li><a href="signin.html">Forgot your password?</a></li>
+            <li><a href="orders.html">Track an existing order</a></li>
+          </ul>
+        </details>
+      </form>
+
+      <!-- Create Account Form -->
+      <form class="auth-form form-signup" action="index.html" method="get">
+        <h2 style="font-size:1.45rem; font-weight:500; margin-bottom:14px;">Create account</h2>
+        <div class="form-group">
+          <label for="su-name">Your name</label>
+          <input id="su-name" type="text" class="form-control" placeholder="First and last name" required>
+        </div>
+        <div class="form-group">
+          <label for="su-email">Email address</label>
+          <input id="su-email" type="email" class="form-control" placeholder="you@university.edu" required>
+        </div>
+        <div class="form-group">
+          <label for="su-pass">Password</label>
+          <input id="su-pass" type="password" class="form-control" placeholder="At least 6 characters" minlength="6" required>
+        </div>
+        <div class="form-group">
+          <label for="su-confirm">Re-enter password</label>
+          <input id="su-confirm" type="password" class="form-control" placeholder="Confirm password" minlength="6" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top:8px;">Create your ShopSphere account</button>
+        <p class="auth-note">This is a coursework demo form built with pure HTML5 validation and CSS3 tab switching.</p>
+      </form>
+    </div>
+
+    <footer class="auth-footer">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Catalog</a>
+        <a href="orders.html">Orders</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <p>&copy; 2026 ShopSphere E-Commerce Project &mdash; Pure HTML5 &amp; CSS3 Coursework.</p>
+    </footer>
+  </main>
+</body>
+</html>

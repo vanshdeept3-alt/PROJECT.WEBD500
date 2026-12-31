@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Orders — ShopSphere</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top" class="bg-white">
+  <header class="site-header">
+    <div class="nav-top">
+      <a href="index.html" class="nav-box brand-logo">shop<span>sphere</span><small>.in</small></a>
+      <form class="nav-search" action="products.html" method="get" role="search">
+        <input name="q" type="search" class="nav-search-input" placeholder="Search orders or products...">
+        <button type="submit" class="nav-search-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+        </button>
+      </form>
+      <a href="signin.html" class="nav-box nav-hide-md">
+        <span class="nav-line-1">Hello, Student</span>
+        <span class="nav-line-2">Account &amp; Lists</span>
+      </a>
+      <a href="cart.html" class="nav-box nav-cart">
+        <span class="cart-icon-wrap">
+          <span class="cart-count">3</span>
+          <svg viewBox="0 0 36 28" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h5l3.5 14h17l3.5-10H9"/>
+            <circle cx="13" cy="23" r="2.2" fill="#ffffff"/>
+            <circle cx="25" cy="23" r="2.2" fill="#ffffff"/>
+          </svg>
+        </span>
+        <span class="nav-line-2">Cart</span>
+      </a>
+    </div>
+    <nav class="nav-sub">
+      <a href="index.html">Home</a>
+      <a href="products.html">All Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="orders.html">Your Orders</a>
+    </nav>
+  </header>
+
+  <main class="orders-wrap">
+    <nav class="breadcrumb">
+      <a href="index.html">Your Account</a> &rsaquo; <span>Your Orders</span>
+    </nav>
+    <h1 style="font-size:1.7rem; font-weight:500;">Your Orders</h1>
+
+    <!-- Pure CSS Tab Filter -->
+    <input type="radio" name="ord-filter" id="ord-all" class="filter-radio" checked>
+    <input type="radio" name="ord-filter" id="ord-transit" class="filter-radio">
+    <input type="radio" name="ord-filter" id="ord-delivered" class="filter-radio">
+
+    <div class="orders-tabs" role="tablist">
+      <label for="ord-all" class="orders-tab">All Orders (3)</label>
+      <label for="ord-transit" class="orders-tab">In Transit (1)</label>
+      <label for="ord-delivered" class="orders-tab">Delivered (2)</label>
+    </div>
+
+    <div class="order-list">
+      <article class="order-card" data-status="transit">
+        <div class="order-card-head">
+          <div>ORDER PLACED<strong>30 December 2026</strong></div>
+          <div>TOTAL<strong>&#8377;3,499.00</strong></div>
+          <div>SHIP TO<strong>Student Name &bull; Bengaluru</strong></div>
+          <div style="margin-left:auto;">ORDER # <strong>SS-402-8839102</strong></div>
+        </div>
+        <div class="order-card-body">
+          <div class="order-thumb"><img src="assets/headphones.svg" alt="SonicWave Headphones"></div>
+          <div>
+            <span class="status-pill status-transit">Out for Delivery</span>
+            <h3 style="font-size:1rem; font-weight:600;">SonicWave Pro Wireless Active Noise-Canceling Headphones</h3>
+            <p style="font-size:0.82rem; color:#565959;">Arriving tomorrow by 8 PM &bull; Return window eligible for 7 days</p>
+            <div class="progress-track" aria-label="Delivery progress: 75%">
+              <div class="progress-fill" style="width:75%;"></div>
+            </div>
+          </div>
+          <div class="order-card-actions" style="display:flex; flex-direction:column; gap:8px;">
+            <a href="product.html" class="btn btn-primary btn-sm">Track package</a>
+            <a href="product.html" class="btn btn-outline btn-sm">View item</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="order-card" data-status="delivered">
+        <div class="order-card-head">
+          <div>ORDER PLACED<strong>12 December 2026</strong></div>
+          <div>TOTAL<strong>&#8377;2,449.00</strong></div>
+          <div>SHIP TO<strong>Student Name &bull; Bengaluru</strong></div>
+          <div style="margin-left:auto;">ORDER # <strong>SS-402-7710248</strong></div>
+        </div>
+        <div class="order-card-body">
+          <div class="order-thumb"><img src="assets/keyboard.svg" alt="KeyCraft Mechanical Keyboard"></div>
+          <div>
+            <span class="status-pill status-delivered">Delivered 14 Dec</span>
+            <h3 style="font-size:1rem; font-weight:600;">KeyCraft TKL Wireless Mechanical Keyboard, Hot-Swap Tactile</h3>
+            <p style="font-size:0.82rem; color:#565959;">Package was handed to hostel reception desk.</p>
+          </div>
+          <div class="order-card-actions" style="display:flex; flex-direction:column; gap:8px;">
+            <a href="cart.html" class="btn btn-primary btn-sm">Buy it again</a>
+            <a href="product.html" class="btn btn-outline btn-sm">Write review</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="order-card" data-status="delivered">
+        <div class="order-card-head">
+          <div>ORDER PLACED<strong>24 November 2026</strong></div>
+          <div>TOTAL<strong>&#8377;1,499.00</strong></div>
+          <div>SHIP TO<strong>Student Name &bull; Bengaluru</strong></div>
+          <div style="margin-left:auto;">ORDER # <strong>SS-402-6641890</strong></div>
+        </div>
+        <div class="order-card-body">
+          <div class="order-thumb"><img src="assets/backpack.svg" alt="Nomad Laptop Backpack"></div>
+          <div>
+            <span class="status-pill status-delivered">Delivered 26 Nov</span>
+            <h3 style="font-size:1rem; font-weight:600;">Nomad 28L Water-Resistant Campus Laptop Backpack</h3>
+            <p style="font-size:0.82rem; color:#565959;">Delivered to your doorstep.</p>
+          </div>
+          <div class="order-card-actions" style="display:flex; flex-direction:column; gap:8px;">
+            <a href="cart.html" class="btn btn-primary btn-sm">Buy it again</a>
+            <a href="products.html" class="btn btn-outline btn-sm">Shop similar</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <a href="#top" class="back-to-top">Back to top</a>
+  <div class="footer-bottom">
+    <p>&copy; 2026 ShopSphere E-Commerce Project &mdash; Pure HTML5 &amp; CSS3 Coursework.</p>
+  </div>
+</body>
+</html>
