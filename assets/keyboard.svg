@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <ellipse cx="120" cy="154" rx="92" ry="9" fill="#cbd5e1" opacity="0.65"/>
+  <rect x="24" y="66" width="192" height="76" rx="10" fill="#1e293b"/>
+  <rect x="34" y="76" width="172" height="56" rx="6" fill="#0f172a"/>
+  <g fill="#334155">
+    <rect x="40" y="82" width="16" height="12" rx="2"/><rect x="60" y="82" width="16" height="12" rx="2"/>
+    <rect x="80" y="82" width="16" height="12" rx="2"/><rect x="100" y="82" width="16" height="12" rx="2"/>
+    <rect x="120" y="82" width="16" height="12" rx="2"/><rect x="140" y="82" width="16" height="12" rx="2"/>
+    <rect x="160" y="82" width="16" height="12" rx="2"/><rect x="180" y="82" width="20" height="12" rx="2" fill="#f59e0b"/>
+    <rect x="40" y="98" width="22" height="12" rx="2"/><rect x="66" y="98" width="16" height="12" rx="2"/>
+    <rect x="86" y="98" width="16" height="12" rx="2"/><rect x="106" y="98" width="16" height="12" rx="2"/>
+    <rect x="126" y="98" width="16" height="12" rx="2"/><rect x="146" y="98" width="16" height="12" rx="2"/>
+    <rect x="166" y="98" width="34" height="12" rx="2" fill="#0ea5e9"/>
+    <rect x="40" y="114" width="26" height="12" rx="2"/><rect x="70" y="114" width="90" height="12" rx="2"/>
+    <rect x="164" y="114" width="16" height="12" rx="2"/><rect x="184" y="114" width="16" height="12" rx="2"/>
+  </g>
+</svg>
