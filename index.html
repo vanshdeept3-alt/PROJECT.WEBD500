@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopSphere — Online Shopping for Electronics, Fashion, Home &amp; More</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <!-- Pure CSS Slide-Out Sidebar Menu (No JS) -->
+  <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox" aria-label="Toggle all categories menu">
+  <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+  <aside class="sidebar-drawer" aria-label="All categories navigation">
+    <div class="sidebar-head">
+      <span>Hello, Student</span>
+      <label for="sidebar-toggle" class="sidebar-close" aria-label="Close menu">&times;</label>
+    </div>
+    <div class="sidebar-section">
+      <h4>Trending</h4>
+      <a href="products.html">Best Sellers <span>&rsaquo;</span></a>
+      <a href="products.html">Today's Deals <span>&rsaquo;</span></a>
+      <a href="products.html">New Releases <span>&rsaquo;</span></a>
+    </div>
+    <div class="sidebar-section">
+      <h4>Shop by Department</h4>
+      <a href="products.html#cat-electronics">Laptops &amp; Computing <span>&rsaquo;</span></a>
+      <a href="products.html#cat-audio">Headphones &amp; Audio <span>&rsaquo;</span></a>
+      <a href="products.html#cat-fashion">Fashion &amp; Footwear <span>&rsaquo;</span></a>
+      <a href="products.html#cat-home">Home &amp; Kitchen <span>&rsaquo;</span></a>
+    </div>
+    <div class="sidebar-section">
+      <h4>Your Account</h4>
+      <a href="orders.html">Returns &amp; Orders <span>&rsaquo;</span></a>
+      <a href="cart.html">Shopping Cart (3) <span>&rsaquo;</span></a>
+      <a href="signin.html">Sign In / Register <span>&rsaquo;</span></a>
+    </div>
+  </aside>
+
+  <!-- Primary Header -->
+  <header class="site-header">
+    <div class="nav-top">
+      <a href="index.html" class="nav-box brand-logo" aria-label="ShopSphere Home">
+        shop<span>sphere</span><small>.in</small>
+      </a>
+
+      <a href="checkout.html" class="nav-box nav-location">
+        <span class="nav-pin" aria-hidden="true">&#128205;</span>
+        <div>
+          <div class="nav-line-1">Deliver to Student</div>
+          <div class="nav-line-2">Bengaluru 560001</div>
+        </div>
+      </a>
+
+      <form class="nav-search" action="products.html" method="get" role="search">
+        <label for="search-cat" class="sr-only">Category</label>
+        <select id="search-cat" name="cat" class="nav-search-cat">
+          <option value="all">All</option>
+          <option value="electronics">Electronics</option>
+          <option value="audio">Audio</option>
+          <option value="fashion">Fashion</option>
+          <option value="home">Home</option>
+        </select>
+        <label for="search-q" class="sr-only">Search products</label>
+        <input id="search-q" name="q" type="search" class="nav-search-input" placeholder="Search ShopSphere.in for laptops, headphones, sneakers...">
+        <button type="submit" class="nav-search-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+        </button>
+      </form>
+
+      <div class="nav-dropdown-wrap nav-hide-md">
+        <a href="signin.html" class="nav-box">
+          <span class="nav-line-1">Hello, sign in</span>
+          <span class="nav-line-2">Account &amp; Lists &#9662;</span>
+        </a>
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-cta">
+            <a href="signin.html" class="btn btn-primary btn-block btn-sm">Sign in</a>
+            <p>New customer? <a href="signin.html">Start here.</a></p>
+          </div>
+          <div class="nav-dropdown-cols">
+            <div>
+              <h4>Your Lists</h4>
+              <ul>
+                <li><a href="products.html">Wish List</a></li>
+                <li><a href="products.html">Student Deals</a></li>
+                <li><a href="products.html">Saved Gadgets</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Your Account</h4>
+              <ul>
+                <li><a href="orders.html">Your Orders</a></li>
+                <li><a href="cart.html">Your Cart</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="orders.html" class="nav-box nav-hide-md">
+        <span class="nav-line-1">Returns</span>
+        <span class="nav-line-2">&amp; Orders</span>
+      </a>
+
+      <a href="cart.html" class="nav-box nav-cart" aria-label="Cart with 3 items">
+        <span class="cart-icon-wrap">
+          <span class="cart-count">3</span>
+          <svg viewBox="0 0 36 28" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h5l3.5 14h17l3.5-10H9"/>
+            <circle cx="13" cy="23" r="2.2" fill="#ffffff"/>
+            <circle cx="25" cy="23" r="2.2" fill="#ffffff"/>
+          </svg>
+        </span>
+        <span class="nav-line-2">Cart</span>
+      </a>
+    </div>
+
+    <!-- Secondary Navigation Strip -->
+    <nav class="nav-sub" aria-label="Secondary navigation">
+      <label for="sidebar-toggle" class="nav-sub-toggle">&#9776; All</label>
+      <a href="products.html">Today's Deals</a>
+      <a href="products.html">Electronics</a>
+      <a href="products.html">Audio</a>
+      <a href="products.html">Fashion</a>
+      <a href="products.html">Home &amp; Kitchen</a>
+      <a href="product.html">Featured Product</a>
+      <a href="orders.html">Orders</a>
+      <a href="products.html" class="nav-promo-tag">Winter Mega Sale &bull; Up to 50% Off</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Pure CSS Hero Carousel (Radio Button Switcher) -->
+    <section class="hero-shell" aria-label="Featured promotions">
+      <input type="radio" name="hero-slide" id="slide1" class="hero-radio" checked>
+      <input type="radio" name="hero-slide" id="slide2" class="hero-radio">
+      <input type="radio" name="hero-slide" id="slide3" class="hero-radio">
+
+      <div class="hero-viewport">
+        <div class="hero-track">
+          <div class="hero-slide hero-slide-1">
+            <div class="hero-copy">
+              <span class="hero-eyebrow">Semester Tech Upgrade</span>
+              <h1>Next-Gen Laptops &amp; Pro Audio Deals</h1>
+              <p>Up to 45% off wireless ANC headphones, ultrabooks, and student desk essentials. Fast free delivery on orders above &#8377;499.</p>
+              <a href="products.html" class="btn btn-primary">Shop Electronics</a>
+            </div>
+            <img src="assets/headphones.svg" alt="Wireless noise-canceling headphones" class="hero-art">
+          </div>
+
+          <div class="hero-slide hero-slide-2">
+            <div class="hero-copy">
+              <span class="hero-eyebrow">Festive Fashion Week</span>
+              <h2>Step Into Comfort &amp; Everyday Style</h2>
+              <p>Discover lightweight running sneakers, weather-ready jackets, and minimalist campus backpacks crafted for daily wear.</p>
+              <a href="products.html" class="btn btn-buy">Explore Fashion</a>
+            </div>
+            <img src="assets/sneakers.svg" alt="Lightweight running sneakers" class="hero-art">
+          </div>
+
+          <div class="hero-slide hero-slide-3">
+            <div class="hero-copy">
+              <span class="hero-eyebrow">Smart Living Store</span>
+              <h2>Upgrade Your Home &amp; Coffee Corner</h2>
+              <p>Save big on programmable coffee brewers, adjustable LED study lamps, and smart speakers delivered right to your doorstep.</p>
+              <a href="products.html" class="btn btn-primary">Browse Home Deals</a>
+            </div>
+            <img src="assets/coffee-maker.svg" alt="Programmable coffee maker" class="hero-art">
+          </div>
+        </div>
+
+        <div class="hero-arrows">
+          <label for="slide3" class="hero-arrow arrow-s1" aria-label="Previous slide">&lsaquo;</label>
+          <label for="slide2" class="hero-arrow arrow-s1" aria-label="Next slide">&rsaquo;</label>
+
+          <label for="slide1" class="hero-arrow arrow-s2" aria-label="Previous slide">&lsaquo;</label>
+          <label for="slide3" class="hero-arrow arrow-s2" aria-label="Next slide">&rsaquo;</label>
+
+          <label for="slide2" class="hero-arrow arrow-s3" aria-label="Previous slide">&lsaquo;</label>
+          <label for="slide1" class="hero-arrow arrow-s3" aria-label="Next slide">&rsaquo;</label>
+        </div>
+
+        <div class="hero-dots" aria-label="Slide selector">
+          <label for="slide1" aria-label="Slide 1"></label>
+          <label for="slide2" aria-label="Slide 2"></label>
+          <label for="slide3" aria-label="Slide 3"></label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overlapping Category Cards -->
+    <div class="container home-overlap">
+      <section class="cat-grid" aria-label="Top shopping categories">
+        <article class="cat-card">
+          <div>
+            <h3>Electronics &amp; Gadgets</h3>
+            <div class="cat-quad">
+              <a href="products.html" class="cat-mini">
+                <div class="cat-mini-img"><img src="assets/laptop.svg" alt="Laptops"></div>
+                <span>Laptops</span>
+              </a>
+              <a href="product.html" class="cat-mini">
+                <div class="cat-mini-img"><img src="assets/headphones.svg" alt="Headphones"></div>
+                <span>Headphones</span>
+              </a>
+              <a href="products.html" class="cat-mini">
+                <div class="cat-mini-img"><img src="assets/smartwatch.svg" alt="Smartwatches"></div>
+                <span>Smartwatches</span>
+              </a>
+              <a href="products.html" class="cat-mini">
+                <div class="cat-mini-img"><img src="assets/smartphone.svg" alt="Smartphones"></div>
+                <span>Smartphones</span>
+              </a>
+            </div>
+          </div>
+          <a href="products.html" class="cat-card-link">See more electronics</a>
+        </article>
+
+        <article class="cat-card">
+          <div>
+            <h3>Up to 50% off | Audio</h3>
+            <a href="product.html" class="cat-single-img">
+              <img src="assets/headphones-blue.svg" alt="SonicWave ANC headphones">
+            </a>
+          </div>
+          <a href="product.html" class="cat-card-link">Explore SonicWave Pro</a>
+        </article>
+
+        <article class="cat-card">
+          <div>
+            <h3>Campus &amp; Travel Style</h3>
+            <div class="cat-quad">
+              <a href="products.html" class="cat-mini">
+                <div class="cat-mini-img"><img src="assets/backpack.svg" alt="Backpacks"></div>
+                <span>Backpacks</span>
+              </a>
+              <a href="products.html" class="cat-mini">
+                <div class="cat-mini-img"><img src="assets/sneakers.svg" alt="Sneakers"></div>
+                <span>Sneakers</span>
+              </a>
+              <a href="products.html" class="cat-mini">
+                <div class="cat-mini-img"><img src="assets/jacket.svg" alt="Jackets"></div>
+                <span>Jackets</span>
+              </a>
+              <a href="products.html" class="cat-mini">
+                <div class="cat-mini-img"><img src="assets/camera.svg" alt="Cameras"></div>
+                <span>Cameras</span>
+              </a>
+            </div>
+          </div>
+          <a href="products.html" class="cat-card-link">Shop all fashion</a>
+        </article>
+
+        <article class="cat-card cat-card-signin">
+          <h3>Sign in for best experience</h3>
+          <p style="font-size: 0.86rem; color: #565959;">Get personalized deals, order tracking, and fast checkout with your student account.</p>
+          <a href="signin.html" class="btn btn-primary btn-block">Sign in securely</a>
+          <div class="cat-single-img" style="margin: 8px 0 0; aspect-ratio: 16 / 9;">
+            <img src="assets/lamp.svg" alt="Study desk lamp deal" style="max-height: 110px;">
+          </div>
+          <a href="products.html" class="cat-card-link">Student desk deals from &#8377;899</a>
+        </article>
+      </section>
+
+      <!-- Today's Deals Horizontal Strip -->
+      <section class="panel-section" aria-labelledby="deals-heading">
+        <div class="section-head">
+          <h2 id="deals-heading">Today's Deals</h2>
+          <a href="products.html">See all deals</a>
+        </div>
+        <div class="deals-strip">
+          <article class="deal-card">
+            <a href="product.html" class="deal-img-box"><img src="assets/headphones.svg" alt="SonicWave ANC Headphones"></a>
+            <div class="deal-meta"><span class="badge-deal">42% off</span><span class="deal-label">Limited time deal</span></div>
+            <div class="price-block"><span class="price-main"><sup>&#8377;</sup>3,499</span><span class="price-mrp">&#8377;5,999</span></div>
+            <a href="product.html" class="deal-title">SonicWave Pro Wireless ANC Over-Ear Headphones (40H Battery)</a>
+          </article>
+
+          <article class="deal-card">
+            <a href="products.html" class="deal-img-box"><img src="assets/laptop.svg" alt="AeroBook 14 Laptop"></a>
+            <div class="deal-meta"><span class="badge-deal">25% off</span><span class="deal-label">Deal of the Day</span></div>
+            <div class="price-block"><span class="price-main"><sup>&#8377;</sup>52,990</span><span class="price-mrp">&#8377;70,990</span></div>
+            <a href="products.html" class="deal-title">AeroBook 14 Ultra-Slim Laptop, 16GB RAM, 512GB NVMe SSD</a>
+          </article>
+
+          <article class="deal-card">
+            <a href="products.html" class="deal-img-box"><img src="assets/smartwatch.svg" alt="PulseFit Smartwatch"></a>
+            <div class="deal-meta"><span class="badge-deal">38% off</span><span class="deal-label">Top Rated</span></div>
+            <div class="price-block"><span class="price-main"><sup>&#8377;</sup>2,799</span><span class="price-mrp">&#8377;4,499</span></div>
+            <a href="products.html" class="deal-title">PulseFit Active 2 AMOLED Smartwatch with SpO2 &amp; GPS</a>
+          </article>
+
+          <article class="deal-card">
+            <a href="products.html" class="deal-img-box"><img src="assets/keyboard.svg" alt="Mechanical Keyboard"></a>
+            <div class="deal-meta"><span class="badge-deal">30% off</span><span class="deal-label">Coder's Pick</span></div>
+            <div class="price-block"><span class="price-main"><sup>&#8377;</sup>2,449</span><span class="price-mrp">&#8377;3,499</span></div>
+            <a href="products.html" class="deal-title">KeyCraft TKL Mechanical Keyboard with Hot-Swap Switches</a>
+          </article>
+
+          <article class="deal-card">
+            <a href="products.html" class="deal-img-box"><img src="assets/coffee-maker.svg" alt="BrewMate Coffee Maker"></a>
+            <div class="deal-meta"><span class="badge-deal">35% off</span><span class="deal-label">Limited time deal</span></div>
+            <div class="price-block"><span class="price-main"><sup>&#8377;</sup>3,899</span><span class="price-mrp">&#8377;5,999</span></div>
+            <a href="products.html" class="deal-title">BrewMate Programmable Drip Coffee Maker, 1.2L Glass Carafe</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mid-page Promotional Banner -->
+      <section class="promo-banner">
+        <div>
+          <h2>ShopSphere Prime-Style Student Delivery</h2>
+          <p>Free one-day delivery, early access to lightning deals, and easy 7-day returns across every order.</p>
+        </div>
+        <a href="products.html" class="btn btn-buy">Explore All Products &rsaquo;</a>
+      </section>
+
+      <!-- Best Sellers Product Grid -->
+      <section class="panel-section" aria-labelledby="bestsellers-heading">
+        <div class="section-head">
+          <h2 id="bestsellers-heading">Best Sellers in Electronics &amp; Everyday Gear</h2>
+          <a href="products.html">View full catalog (12 items)</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <a href="product.html" class="product-card-img">
+              <span class="badge-choice">ShopSphere's <span>Choice</span></span>
+              <img src="assets/headphones.svg" alt="SonicWave Pro Headphones">
+            </a>
+            <a href="product.html" class="product-card-title">SonicWave Pro Wireless Active Noise-Canceling Headphones — Midnight Black</a>
+            <div class="rating-row"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span>4,284</span></div>
+            <div class="price-block"><span class="price-main"><sup>&#8377;</sup>3,499</span><span class="price-mrp">&#8377;5,999</span><span class="price-off">(42% off)</span></div>
+            <span class="badge-prime">FastFree</span>
+            <span class="product-card-delivery">FREE delivery <strong>Tomorrow</strong></span>
+            <div class="product-card-actions">
+              <a href="cart.html" class="btn btn-primary btn-block btn-sm">Add to Cart</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="products.html" class="product-card-img">
+              <span class="badge-deal">-28%</span>
+              <img src="assets/smartphone.svg" alt="Nova X5 5G Smartphone">
+            </a>
+            <a href="products.html" class="product-card-title">Nova X5 5G Smartphone (8GB RAM, 128GB Storage, 120Hz OLED Display)</a>
+            <div class="rating-row"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span> <span>2,916</span></div>
+            <div class="price-block"><span class="price-main"><sup>&#8377;</sup>17,999</span><span class="price-mrp">&#8377;24,999</span><span class="price-off">(28% off)</span></div>
+            <span class="badge-prime">FastFree</span>
+            <span class="product-card-delivery">FREE delivery <strong>Tomorrow</strong></span>
+            <div class="product-card-actions">
+              <a href="cart.html" class="btn btn-primary btn-block btn-sm">Add to Cart</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="products.html" class="product-card-img">
+              <img src="assets/backpack.svg" alt="Nomad Urban Backpack">
+            </a>
+            <a href="products.html" class="product-card-title">Nomad 28L Water-Resistant Laptop Backpack with USB Charging Port</a>
+            <div class="rating-row"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span>1,642</span></div>
+            <div class="price-block"><span class="price-main"><sup>&#8377;</sup>1,499</span><span class="price-mrp">&#8377;2,499</span><span class="price-off">(40% off)</span></div>
+            <span class="badge-prime">FastFree</span>
+            <span class="product-card-delivery">FREE delivery <strong>Sat, 2 Jan</strong></span>
+            <div class="product-card-actions">
+              <a href="cart.html" class="btn btn-primary btn-block btn-sm">Add to Cart</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="products.html" class="product-card-img">
+              <span class="badge-deal">-33%</span>
+              <img src="assets/speaker.svg" alt="BassBox Mini Speaker">
+            </a>
+            <a href="products.html" class="product-card-title">BassBox Mini 20W Portable Bluetooth Speaker, IPX7 Waterproof</a>
+            <div class="rating-row"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span> <span>3,051</span></div>
+            <div class="price-block"><span class="price-main"><sup>&#8377;</sup>1,999</span><span class="price-mrp">&#8377;2,999</span><span class="price-off">(33% off)</span></div>
+            <span class="badge-prime">FastFree</span>
+            <span class="product-card-delivery">FREE delivery <strong>Tomorrow</strong></span>
+            <div class="product-card-actions">
+              <a href="cart.html" class="btn btn-primary btn-block btn-sm">Add to Cart</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- Bottom Sign-in Prompt -->
+    <section class="signin-strip">
+      <p>See personalized recommendations</p>
+      <a href="signin.html" class="btn btn-primary" style="min-width: 230px;">Sign in</a>
+      <p class="sub-note">New customer? <a href="signin.html">Start here.</a></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <a href="#top" class="back-to-top">Back to top</a>
+  <footer class="footer-main">
+    <div class="footer-cols">
+      <div>
+        <h4>Get to Know Us</h4>
+        <ul>
+          <li><a href="index.html">About ShopSphere</a></li>
+          <li><a href="products.html">Careers &amp; Campus Program</a></li>
+          <li><a href="products.html">Press Releases</a></li>
+          <li><a href="products.html">ShopSphere Science</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect with Us</h4>
+        <ul>
+          <li><a href="index.html">Instagram</a></li>
+          <li><a href="index.html">X / Twitter</a></li>
+          <li><a href="index.html">YouTube</a></li>
+          <li><a href="index.html">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Make Money with Us</h4>
+        <ul>
+          <li><a href="signin.html">Sell on ShopSphere</a></li>
+          <li><a href="products.html">Advertise Your Products</a></li>
+          <li><a href="products.html">Become an Affiliate</a></li>
+          <li><a href="products.html">Student Creator Hub</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Let Us Help You</h4>
+        <ul>
+          <li><a href="orders.html">Your Orders</a></li>
+          <li><a href="cart.html">Shipping Rates &amp; Policies</a></li>
+          <li><a href="orders.html">Returns &amp; Replacements</a></li>
+          <li><a href="signin.html">Help Center</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <div class="footer-brand-row">
+      <strong style="color:#ffffff; font-size:1.1rem;">shop<span style="color:#febd69;">sphere</span>.in</strong>
+      <span class="footer-chip">&#127760; English</span>
+      <span class="footer-chip">&#8377; INR &mdash; India</span>
+    </div>
+    <p>&copy; 2026 ShopSphere E-Commerce Project &mdash; Built with Pure HTML5 &amp; CSS3 for Semester Coursework.</p>
+  </div>
+</body>
+</html>
