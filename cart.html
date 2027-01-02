@@ -10,12 +10,13 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox" aria-label="Toggle menu">
-  <label for="sidebar-toggle" class="sidebar-backdrop"></label>
-  <aside class="sidebar-drawer">
+  <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+  <aside class="sidebar-drawer" aria-label="Quick navigation menu">
     <div class="sidebar-head">
       <span>Hello, Student</span>
-      <label for="sidebar-toggle" class="sidebar-close">&times;</label>
+      <label for="sidebar-toggle" class="sidebar-close" aria-label="Close menu">&times;</label>
     </div>
     <div class="sidebar-section">
       <h4>Quick Links</h4>
@@ -27,9 +28,10 @@
 
   <header class="site-header">
     <div class="nav-top">
-      <a href="index.html" class="nav-box brand-logo">shop<span>sphere</span><small>.in</small></a>
+      <a href="index.html" class="nav-box brand-logo" aria-label="ShopSphere Home">shop<span>sphere</span><small>.in</small></a>
       <form class="nav-search" action="products.html" method="get" role="search">
-        <input name="q" type="search" class="nav-search-input" placeholder="Search ShopSphere.in...">
+        <label for="cart-search-q" class="sr-only">Search products</label>
+        <input id="cart-search-q" name="q" type="search" class="nav-search-input" placeholder="Search ShopSphere.in...">
         <button type="submit" class="nav-search-btn" aria-label="Search">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
         </button>
@@ -42,7 +44,7 @@
         <span class="nav-line-1">Returns</span>
         <span class="nav-line-2">&amp; Orders</span>
       </a>
-      <a href="cart.html" class="nav-box nav-cart">
+      <a href="cart.html" class="nav-box nav-cart" aria-label="Cart with 3 items">
         <span class="cart-icon-wrap">
           <span class="cart-count">3</span>
           <svg viewBox="0 0 36 28" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -54,7 +56,7 @@
         <span class="nav-line-2">Cart</span>
       </a>
     </div>
-    <nav class="nav-sub">
+    <nav class="nav-sub" aria-label="Secondary navigation">
       <label for="sidebar-toggle" class="nav-sub-toggle">&#9776; All</label>
       <a href="index.html">Home</a>
       <a href="products.html">Continue Shopping</a>
@@ -62,7 +64,7 @@
     </nav>
   </header>
 
-  <main class="container">
+  <main id="main-content" class="container" tabindex="-1">
     <div class="cart-layout">
       <!-- Left: Cart Items -->
       <section class="cart-panel" aria-label="Shopping cart items">
