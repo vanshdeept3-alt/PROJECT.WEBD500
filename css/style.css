@@ -2293,3 +2293,59 @@ main {
     padding: 22px;
   }
 }
+
+/* ==========================================================================
+   Print Stylesheet (Clean Order Receipts & Checkout Summaries)
+   ========================================================================== */
+@media print {
+  .site-header,
+  .sidebar-checkbox,
+  .sidebar-backdrop,
+  .sidebar-drawer,
+  .back-to-top,
+  .footer-main,
+  .nav-search,
+  .orders-tabs,
+  .filter-pills,
+  .filter-sidebar,
+  .order-card-actions,
+  .btn {
+    display: none !important;
+  }
+
+  body,
+  body.bg-white {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .container,
+  .orders-wrap {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .order-card,
+  .checkout-card,
+  .cart-panel,
+  .cart-summary {
+    box-shadow: none !important;
+    border: 1px solid #999999 !important;
+    break-inside: avoid;
+  }
+
+  .checkout-layout,
+  .cart-layout {
+    grid-template-columns: 1fr !important;
+  }
+
+  .checkout-sidebar-sticky,
+  .cart-summary {
+    position: static !important;
+  }
+
+  a {
+    color: #000000 !important;
+    text-decoration: none !important;
+  }
+}
