@@ -2184,6 +2184,386 @@ main {
   font-size: 0.78rem;
 }
 
+
+/* ==========================================================================
+   Reusable Component Helpers (Replaces Inline Styles Across Pages)
+   ========================================================================== */
+.cat-card-desc {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.cat-single-img-compact {
+  margin: 8px 0 0;
+  aspect-ratio: 16 / 9;
+}
+
+.cat-single-img-compact img {
+  max-height: 110px;
+}
+
+.signin-strip-btn {
+  min-width: 230px;
+}
+
+.footer-brand-name {
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+.footer-brand-accent {
+  color: var(--accent-amber);
+}
+
+.results-query {
+  color: #c45500;
+  font-weight: 700;
+}
+
+.sort-label {
+  font-size: 0.82rem;
+  margin-right: 6px;
+}
+
+.pdp-rating-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.pdp-rating-score {
+  color: var(--text-primary);
+}
+
+.pdp-submeta {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.pdp-deal-badge {
+  margin-bottom: 6px;
+}
+
+.pdp-discount-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.pdp-discount-pct {
+  font-size: 1.55rem;
+  color: var(--price-red);
+  font-weight: 400;
+}
+
+.pdp-mrp-tight {
+  margin-top: 2px;
+}
+
+.pdp-tax-note {
+  font-size: 0.82rem;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+
+.pdp-swatch-title {
+  font-size: 0.88rem;
+}
+
+.swatch-dot-black {
+  background: #0f172a;
+}
+
+.swatch-dot-blue {
+  background: #1d4ed8;
+}
+
+.swatch-dot-sage {
+  background: #059669;
+}
+
+.pdp-section-title {
+  font-size: 1rem;
+}
+
+.pdp-section-title-spaced {
+  font-size: 1rem;
+  margin-top: 12px;
+}
+
+.pdp-delivery-copy {
+  font-size: 0.86rem;
+}
+
+.pdp-eta-highlight {
+  color: var(--success-green);
+  font-weight: 600;
+}
+
+.pdp-divider-tight {
+  margin: 6px 0;
+}
+
+.pdp-reviews-title {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+
+.pdp-rating-summary {
+  margin-bottom: 4px;
+}
+
+.pdp-stars-lg {
+  font-size: 1.1rem;
+}
+
+.pdp-rating-value {
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.pdp-reviews-sub {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.rating-bar-74 {
+  width: 74%;
+}
+
+.rating-bar-16 {
+  width: 16%;
+}
+
+.rating-bar-6 {
+  width: 6%;
+}
+
+.rating-bar-2 {
+  width: 2%;
+}
+
+.pdp-top-reviews-title {
+  font-size: 1.12rem;
+  margin-bottom: 16px;
+}
+
+.review-meta {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.cart-price-col {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.cart-item-link {
+  color: var(--text-primary);
+}
+
+.cart-gift-label {
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.cart-summary-subtotal {
+  font-size: 1.12rem;
+}
+
+.cart-summary-gift {
+  font-size: 0.84rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cart-summary-note {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border-card);
+  padding-top: 10px;
+}
+
+.checkout-logo {
+  font-size: 1.55rem;
+  margin: 0;
+}
+
+.checkout-title {
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+
+.checkout-pay-meta {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.checkout-pay-available {
+  font-size: 0.76rem;
+  color: var(--success-green);
+}
+
+.checkout-cod-note {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.checkout-eta {
+  font-size: 0.88rem;
+  color: var(--success-green);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.checkout-review-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.88rem;
+}
+
+.checkout-review-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.checkout-sidebar-sticky {
+  position: sticky;
+  top: 20px;
+}
+
+.checkout-submit-btn {
+  margin-bottom: 10px;
+}
+
+.checkout-terms {
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.checkout-summary-title {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.checkout-free-text {
+  color: var(--success-green);
+}
+
+.modal-box {
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 2px 6px;
+}
+
+.modal-close:hover {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.modal-title {
+  margin-bottom: 8px;
+}
+
+.modal-copy {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.modal-order-id {
+  font-size: 0.84rem;
+  background: #f5f7f8;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 18px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.auth-heading {
+  font-size: 1.45rem;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.auth-submit-btn {
+  margin-top: 8px;
+}
+
+.auth-help-details {
+  margin-top: 12px;
+  font-size: 0.82rem;
+}
+
+.auth-help-summary {
+  cursor: pointer;
+  color: var(--link-teal);
+}
+
+.auth-help-list {
+  list-style: none;
+  padding: 8px 0 0 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.orders-title {
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+.order-head-id {
+  margin-left: auto;
+}
+
+.order-item-title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.order-item-meta {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.progress-fill-75 {
+  width: 75%;
+}
+
+.order-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
