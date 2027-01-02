@@ -9,7 +9,8 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-white">
+<body id="top" class="bg-white">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="checkout-header">
     <div class="container checkout-header-inner">
       <a href="index.html" class="auth-logo checkout-logo">shop<span>sphere</span>.in</a>
@@ -22,7 +23,7 @@
     </div>
   </header>
 
-  <main class="container">
+  <main id="main-content" class="container" tabindex="-1">
     <form class="checkout-layout" action="#order-confirmed" method="get">
       <div>
         <!-- Step 1: Shipping Address -->
@@ -31,27 +32,27 @@
           <div class="form-grid">
             <div class="form-group">
               <label for="full-name">Full name</label>
-              <input id="full-name" type="text" class="form-control" value="Student Name" required>
+              <input id="full-name" type="text" class="form-control" autocomplete="name" value="Student Name" required>
             </div>
             <div class="form-group">
               <label for="phone">Mobile number</label>
-              <input id="phone" type="tel" class="form-control" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+              <input id="phone" type="tel" class="form-control" autocomplete="tel" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
             </div>
             <div class="form-group full">
               <label for="address1">Flat, House no., Building, Campus Hostel</label>
-              <input id="address1" type="text" class="form-control" placeholder="e.g. Room 204, Innovation Hostel" required>
+              <input id="address1" type="text" class="form-control" autocomplete="street-address" placeholder="e.g. Room 204, Innovation Hostel" required>
             </div>
             <div class="form-group">
               <label for="city">City</label>
-              <input id="city" type="text" class="form-control" value="Bengaluru" required>
+              <input id="city" type="text" class="form-control" autocomplete="address-level2" value="Bengaluru" required>
             </div>
             <div class="form-group">
               <label for="pincode">PIN code</label>
-              <input id="pincode" type="text" class="form-control" value="560001" pattern="[0-9]{6}" required>
+              <input id="pincode" type="text" class="form-control" autocomplete="postal-code" value="560001" pattern="[0-9]{6}" required>
             </div>
             <div class="form-group full">
               <label for="state">State</label>
-              <select id="state" class="form-control">
+              <select id="state" class="form-control" autocomplete="address-level1">
                 <option selected>Karnataka</option>
                 <option>Maharashtra</option>
                 <option>Delhi NCR</option>
@@ -72,15 +73,15 @@
             <div class="pay-body form-grid">
               <div class="form-group full">
                 <label for="card-num">Card number</label>
-                <input id="card-num" type="text" class="form-control" placeholder="4532 •••• •••• 8910">
+                <input id="card-num" type="text" class="form-control" autocomplete="cc-number" inputmode="numeric" placeholder="4532 •••• •••• 8910">
               </div>
               <div class="form-group">
                 <label for="card-exp">Expiry (MM/YY)</label>
-                <input id="card-exp" type="text" class="form-control" placeholder="08/29">
+                <input id="card-exp" type="text" class="form-control" autocomplete="cc-exp" placeholder="08/29">
               </div>
               <div class="form-group">
                 <label for="card-cvv">CVV</label>
-                <input id="card-cvv" type="password" class="form-control" placeholder="•••" maxlength="4">
+                <input id="card-cvv" type="password" class="form-control" autocomplete="cc-csc" inputmode="numeric" placeholder="•••" maxlength="4">
               </div>
             </div>
           </details>
@@ -132,7 +133,8 @@
   <!-- Pure CSS Order Confirmation Modal (:target) -->
   <div id="order-confirmed" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
     <div class="modal-box">
-      <div class="modal-check">&#10003;</div>
+      <a href="#top" class="modal-close" aria-label="Close confirmation dialog">&times;</a>
+      <div class="modal-check" aria-hidden="true">&#10003;</div>
       <h2 id="confirm-title" class="modal-title">Order placed, thank you!</h2>
       <p class="modal-copy">Confirmation sent to your email. Your package is estimated to arrive <strong>Tomorrow</strong>.</p>
       <p class="modal-order-id">Order ID: <strong>#SS-402-8839102</strong></p>
