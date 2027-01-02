@@ -10,13 +10,14 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <!-- Pure CSS Slide-Out Sidebar Menu -->
   <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox" aria-label="Toggle menu">
-  <label for="sidebar-toggle" class="sidebar-backdrop"></label>
-  <aside class="sidebar-drawer">
+  <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+  <aside class="sidebar-drawer" aria-label="All categories navigation">
     <div class="sidebar-head">
       <span>Hello, Student</span>
-      <label for="sidebar-toggle" class="sidebar-close">&times;</label>
+      <label for="sidebar-toggle" class="sidebar-close" aria-label="Close menu">&times;</label>
     </div>
     <div class="sidebar-section">
       <h4>Shop by Department</h4>
@@ -29,9 +30,9 @@
 
   <header class="site-header">
     <div class="nav-top">
-      <a href="index.html" class="nav-box brand-logo">shop<span>sphere</span><small>.in</small></a>
+      <a href="index.html" class="nav-box brand-logo" aria-label="ShopSphere Home">shop<span>sphere</span><small>.in</small></a>
       <a href="checkout.html" class="nav-box nav-location">
-        <span class="nav-pin">&#128205;</span>
+        <span class="nav-pin" aria-hidden="true">&#128205;</span>
         <div>
           <div class="nav-line-1">Deliver to Student</div>
           <div class="nav-line-2">Bengaluru 560001</div>
@@ -45,7 +46,8 @@
           <option value="fashion">Fashion</option>
           <option value="home">Home</option>
         </select>
-        <input name="q" type="search" class="nav-search-input" placeholder="Search ShopSphere.in...">
+        <label for="products-search-q" class="sr-only">Search products</label>
+        <input id="products-search-q" name="q" type="search" class="nav-search-input" placeholder="Search ShopSphere.in...">
         <button type="submit" class="nav-search-btn" aria-label="Search">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
         </button>
@@ -58,7 +60,7 @@
         <span class="nav-line-1">Returns</span>
         <span class="nav-line-2">&amp; Orders</span>
       </a>
-      <a href="cart.html" class="nav-box nav-cart">
+      <a href="cart.html" class="nav-box nav-cart" aria-label="Cart with 3 items">
         <span class="cart-icon-wrap">
           <span class="cart-count">3</span>
           <svg viewBox="0 0 36 28" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -70,7 +72,7 @@
         <span class="nav-line-2">Cart</span>
       </a>
     </div>
-    <nav class="nav-sub">
+    <nav class="nav-sub" aria-label="Secondary navigation">
       <label for="sidebar-toggle" class="nav-sub-toggle">&#9776; All</label>
       <a href="index.html">Home</a>
       <a href="products.html">Today's Deals</a>
@@ -98,7 +100,7 @@
     </div>
   </div>
 
-  <main class="container">
+  <main id="main-content" class="container" tabindex="-1">
     <div class="catalog-layout">
       <!-- Sidebar Filters -->
       <aside class="filter-sidebar" aria-label="Product filters">
