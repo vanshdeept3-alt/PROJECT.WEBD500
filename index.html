@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <!-- Pure CSS Slide-Out Sidebar Menu (No JS) -->
   <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox" aria-label="Toggle all categories menu">
   <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
@@ -121,7 +122,7 @@
 
     <!-- Secondary Navigation Strip -->
     <nav class="nav-sub" aria-label="Secondary navigation">
-      <label for="sidebar-toggle" class="nav-sub-toggle">&#9776; All</label>
+      <label for="sidebar-toggle" class="nav-sub-toggle" aria-label="Open all categories menu">&#9776; All</label>
       <a href="products.html">Today's Deals</a>
       <a href="products.html">Electronics</a>
       <a href="products.html">Audio</a>
@@ -133,7 +134,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <!-- Pure CSS Hero Carousel (Radio Button Switcher) -->
     <section class="hero-shell" aria-label="Featured promotions">
       <input type="radio" name="hero-slide" id="slide1" class="hero-radio" checked>
@@ -311,7 +312,7 @@
       </section>
 
       <!-- Mid-page Promotional Banner -->
-      <section class="promo-banner">
+      <section class="promo-banner" aria-label="Student delivery promotion">
         <div>
           <h2>ShopSphere Prime-Style Student Delivery</h2>
           <p>Free one-day delivery, early access to lightning deals, and easy 7-day returns across every order.</p>
