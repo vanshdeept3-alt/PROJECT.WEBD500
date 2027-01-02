@@ -12,8 +12,8 @@
 <body class="bg-white">
   <header class="checkout-header">
     <div class="container checkout-header-inner">
-      <a href="index.html" class="auth-logo" style="font-size:1.55rem; margin:0;">shop<span>sphere</span>.in</a>
-      <h1 style="font-size:1.35rem; font-weight:500;">Checkout (<a href="cart.html">3 items</a>)</h1>
+      <a href="index.html" class="auth-logo checkout-logo">shop<span>sphere</span>.in</a>
+      <h1 class="checkout-title">Checkout (<a href="cart.html">3 items</a>)</h1>
       <div class="checkout-steps nav-hide-md">
         <span><strong>1. Address</strong></span> &rsaquo;
         <span>2. Payment</span> &rsaquo;
@@ -68,7 +68,7 @@
           <h2>2. Payment method</h2>
 
           <details class="pay-option" open>
-            <summary><span>&#128179; Credit or Debit Card</span><span style="font-size:0.76rem; color:#565959;">Visa &bull; Mastercard &bull; RuPay</span></summary>
+            <summary><span>&#128179; Credit or Debit Card</span><span class="checkout-pay-meta">Visa &bull; Mastercard &bull; RuPay</span></summary>
             <div class="pay-body form-grid">
               <div class="form-group full">
                 <label for="card-num">Card number</label>
@@ -86,7 +86,7 @@
           </details>
 
           <details class="pay-option">
-            <summary><span>&#128241; UPI Apps</span><span style="font-size:0.76rem; color:#565959;">GPay &bull; PhonePe &bull; Paytm</span></summary>
+            <summary><span>&#128241; UPI Apps</span><span class="checkout-pay-meta">GPay &bull; PhonePe &bull; Paytm</span></summary>
             <div class="pay-body">
               <div class="form-group">
                 <label for="upi-id">Enter UPI ID</label>
@@ -96,8 +96,8 @@
           </details>
 
           <details class="pay-option">
-            <summary><span>&#128181; Cash on Delivery / Pay on Delivery</span><span style="font-size:0.76rem; color:#007600;">Available</span></summary>
-            <div class="pay-body" style="font-size:0.86rem; color:#565959;">
+            <summary><span>&#128181; Cash on Delivery / Pay on Delivery</span><span class="checkout-pay-available">Available</span></summary>
+            <div class="pay-body checkout-cod-note">
               Pay using cash, UPI, or card when your order arrives at your doorstep.
             </div>
           </details>
@@ -106,24 +106,24 @@
         <!-- Step 3: Items Review -->
         <section class="checkout-card">
           <h2>3. Review items &amp; delivery</h2>
-          <p style="font-size:0.88rem; color:#007600; font-weight:700; margin-bottom:10px;">Arriving Tomorrow &mdash; FREE FastFree Delivery</p>
-          <ul style="list-style:none; display:flex; flex-direction:column; gap:10px; font-size:0.88rem;">
-            <li style="display:flex; justify-content:space-between;"><span>SonicWave Pro Wireless ANC Headphones (x1)</span><strong>&#8377;3,499</strong></li>
-            <li style="display:flex; justify-content:space-between;"><span>KeyCraft TKL Mechanical Keyboard (x1)</span><strong>&#8377;2,449</strong></li>
-            <li style="display:flex; justify-content:space-between;"><span>Nomad 28L Campus Laptop Backpack (x1)</span><strong>&#8377;1,499</strong></li>
+          <p class="checkout-eta">Arriving Tomorrow &mdash; FREE FastFree Delivery</p>
+          <ul class="checkout-review-list">
+            <li class="checkout-review-item"><span>SonicWave Pro Wireless ANC Headphones (x1)</span><strong>&#8377;3,499</strong></li>
+            <li class="checkout-review-item"><span>KeyCraft TKL Mechanical Keyboard (x1)</span><strong>&#8377;2,449</strong></li>
+            <li class="checkout-review-item"><span>Nomad 28L Campus Laptop Backpack (x1)</span><strong>&#8377;1,499</strong></li>
           </ul>
         </section>
       </div>
 
       <!-- Sticky Order Summary -->
-      <aside class="checkout-card" style="position:sticky; top:20px;">
-        <button type="submit" class="btn btn-primary btn-block" style="margin-bottom:10px;">Place your order</button>
-        <p style="font-size:0.74rem; color:#565959; text-align:center; margin-bottom:14px;">By placing your order, you agree to ShopSphere's demo checkout terms.</p>
+      <aside class="checkout-card checkout-sidebar-sticky">
+        <button type="submit" class="btn btn-primary btn-block checkout-submit-btn">Place your order</button>
+        <p class="checkout-terms">By placing your order, you agree to ShopSphere's demo checkout terms.</p>
 
-        <h3 style="font-size:1rem; margin-bottom:10px;">Order Summary</h3>
+        <h3 class="checkout-summary-title">Order Summary</h3>
         <div class="summary-row"><span>Items (3):</span><span>&#8377;7,447.00</span></div>
-        <div class="summary-row"><span>Delivery:</span><span style="color:#007600;">&#8377;0.00 (FREE)</span></div>
-        <div class="summary-row"><span>Student Discount:</span><span style="color:#007600;">&minus;&#8377;250.00</span></div>
+        <div class="summary-row"><span>Delivery:</span><span class="checkout-free-text">&#8377;0.00 (FREE)</span></div>
+        <div class="summary-row"><span>Student Discount:</span><span class="checkout-free-text">&minus;&#8377;250.00</span></div>
         <div class="summary-total"><span>Order Total:</span><span>&#8377;7,197.00</span></div>
       </aside>
     </form>
@@ -133,10 +133,10 @@
   <div id="order-confirmed" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
     <div class="modal-box">
       <div class="modal-check">&#10003;</div>
-      <h2 id="confirm-title" style="margin-bottom:8px;">Order placed, thank you!</h2>
-      <p style="font-size:0.9rem; color:#565959; margin-bottom:14px;">Confirmation sent to your email. Your package is estimated to arrive <strong>Tomorrow</strong>.</p>
-      <p style="font-size:0.84rem; background:#f5f7f8; padding:8px 12px; border-radius:6px; margin-bottom:18px;">Order ID: <strong>#SS-402-8839102</strong></p>
-      <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+      <h2 id="confirm-title" class="modal-title">Order placed, thank you!</h2>
+      <p class="modal-copy">Confirmation sent to your email. Your package is estimated to arrive <strong>Tomorrow</strong>.</p>
+      <p class="modal-order-id">Order ID: <strong>#SS-402-8839102</strong></p>
+      <div class="modal-actions">
         <a href="orders.html" class="btn btn-primary">Track Order</a>
         <a href="index.html" class="btn btn-outline">Back to Home</a>
       </div>
