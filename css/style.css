@@ -2674,6 +2674,24 @@ main {
   }
 }
 
+
+/* Smooth offset when jumping to anchored sections under the sticky header */
+[id] {
+  scroll-margin-top: 112px;
+}
+
+.filter-radio:focus-visible ~ .filter-pills {
+  outline: 2px solid var(--accent-amber);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
+}
+
+.faq-item:target,
+.policy-section:target {
+  border-color: var(--accent-amber-hover);
+  box-shadow: 0 0 0 3px rgba(254, 189, 105, 0.35);
+}
+
 /* ==========================================================================
    Print Stylesheet (Clean Order Receipts & Checkout Summaries)
    ========================================================================== */
