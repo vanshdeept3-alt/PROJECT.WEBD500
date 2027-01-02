@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Center &amp; FAQ — ShopSphere</title>
+  <meta name="description" content="Find answers about ShopSphere orders, delivery timelines, returns, payments, and student accounts using pure HTML5 FAQ accordions.">
+  <meta name="theme-color" content="#131921">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox" aria-label="Toggle menu">
+  <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+  <aside class="sidebar-drawer" aria-label="Quick navigation menu">
+    <div class="sidebar-head">
+      <span>Hello, Student</span>
+      <label for="sidebar-toggle" class="sidebar-close" aria-label="Close menu">&times;</label>
+    </div>
+    <div class="sidebar-section">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home <span>&rsaquo;</span></a>
+      <a href="products.html">All Products <span>&rsaquo;</span></a>
+      <a href="wishlist.html">Wish List <span>&rsaquo;</span></a>
+      <a href="orders.html">Returns &amp; Orders <span>&rsaquo;</span></a>
+      <a href="about.html">About &amp; Policies <span>&rsaquo;</span></a>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="nav-top">
+      <a href="index.html" class="nav-box brand-logo" aria-label="ShopSphere Home">shop<span>sphere</span><small>.in</small></a>
+      <form class="nav-search" action="products.html" method="get" role="search">
+        <label for="help-search-q" class="sr-only">Search products</label>
+        <input id="help-search-q" name="q" type="search" class="nav-search-input" placeholder="Search ShopSphere.in...">
+        <button type="submit" class="nav-search-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+        </button>
+      </form>
+      <a href="signin.html" class="nav-box nav-hide-md">
+        <span class="nav-line-1">Hello, sign in</span>
+        <span class="nav-line-2">Account &amp; Lists</span>
+      </a>
+      <a href="orders.html" class="nav-box nav-hide-md">
+        <span class="nav-line-1">Returns</span>
+        <span class="nav-line-2">&amp; Orders</span>
+      </a>
+      <a href="cart.html" class="nav-box nav-cart" aria-label="Cart with 3 items">
+        <span class="cart-icon-wrap">
+          <span class="cart-count">3</span>
+          <svg viewBox="0 0 36 28" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h5l3.5 14h17l3.5-10H9"/>
+            <circle cx="13" cy="23" r="2.2" fill="#ffffff"/>
+            <circle cx="25" cy="23" r="2.2" fill="#ffffff"/>
+          </svg>
+        </span>
+        <span class="nav-line-2">Cart</span>
+      </a>
+    </div>
+    <nav class="nav-sub" aria-label="Secondary navigation">
+      <label for="sidebar-toggle" class="nav-sub-toggle" aria-label="Open menu">&#9776; All</label>
+      <a href="index.html">Home</a>
+      <a href="products.html">All Products</a>
+      <a href="wishlist.html">Wish List</a>
+      <a href="orders.html">Your Orders</a>
+      <a href="about.html">About &amp; Policies</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container info-page" tabindex="-1">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a> &rsaquo; <span>Help Center &amp; FAQ</span>
+    </nav>
+
+    <section class="info-hero">
+      <h1>Hello, how can we help you?</h1>
+      <p>Quick answers for orders, delivery, returns, payments, and student accounts. Built with native HTML5 <code>&lt;details&gt;</code> accordions — zero JavaScript.</p>
+      <div class="info-topic-links">
+        <a href="#faq-delivery" class="btn btn-primary btn-sm">Delivery &amp; Shipping</a>
+        <a href="#faq-returns" class="btn btn-outline btn-sm">Returns &amp; Refunds</a>
+        <a href="#faq-payments" class="btn btn-outline btn-sm">Payments</a>
+        <a href="#faq-account" class="btn btn-outline btn-sm">Student Account</a>
+      </div>
+    </section>
+
+    <section class="info-grid" aria-label="Quick self-service actions">
+      <article class="info-card">
+        <h2>Track Your Orders</h2>
+        <p>Check live delivery status, order IDs, and past purchases.</p>
+        <a href="orders.html" class="cat-card-link">Go to Your Orders &rsaquo;</a>
+      </article>
+      <article class="info-card">
+        <h2>Manage Wish List</h2>
+        <p>Revisit saved gadgets, backpacks, and study desk gear.</p>
+        <a href="wishlist.html" class="cat-card-link">Open Wish List &rsaquo;</a>
+      </article>
+      <article class="info-card">
+        <h2>Shipping &amp; Policies</h2>
+        <p>Read full details on FastFree shipping and 7-day replacements.</p>
+        <a href="about.html#shipping" class="cat-card-link">View Policies &rsaquo;</a>
+      </article>
+    </section>
+
+    <section class="panel-section" aria-labelledby="faq-heading">
+      <div class="section-head">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details id="faq-delivery" class="faq-item" open>
+          <summary>How fast is FastFree student delivery?</summary>
+          <p>Eligible orders placed above &#8377;499 qualify for free one-day delivery to Bengaluru 560001 and major campus locations. Estimated arrival dates appear on each product page and inside checkout.</p>
+        </details>
+
+        <details id="faq-returns" class="faq-item">
+          <summary>How do 7-day returns and replacements work?</summary>
+          <p>If an item arrives damaged or does not match the listing, you can request a replacement within 7 days of delivery from the <a href="orders.html">Your Orders</a> page.</p>
+        </details>
+
+        <details id="faq-payments" class="faq-item">
+          <summary>Which payment methods are supported on checkout?</summary>
+          <p>The demo checkout supports Credit/Debit Cards (Visa, Mastercard, RuPay), UPI Apps (GPay, PhonePe, Paytm), and Cash on Delivery via the native expandable payment accordion.</p>
+        </details>
+
+        <details id="faq-account" class="faq-item">
+          <summary>Do I need a password reset for this coursework demo?</summary>
+          <p>ShopSphere is a static HTML5 and CSS3 coursework site with zero backend database. Forms demonstrate native HTML5 validation (email format, pattern checks, and minimum password length).</p>
+        </details>
+
+        <details id="faq-offline" class="faq-item">
+          <summary>Does ShopSphere work completely offline?</summary>
+          <p>Yes. Every stylesheet and vector SVG product illustration is stored locally inside <code>css/</code> and <code>assets/</code>, so the entire storefront renders without internet access.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <a href="#top" class="back-to-top">Back to top</a>
+  <footer class="footer-main">
+    <div class="footer-cols">
+      <div>
+        <h4>Get to Know Us</h4>
+        <ul>
+          <li><a href="about.html">About ShopSphere</a></li>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="about.html#student-perks">Student Perks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Your Account</h4>
+        <ul>
+          <li><a href="orders.html">Your Orders</a></li>
+          <li><a href="wishlist.html">Wish List</a></li>
+          <li><a href="signin.html">Sign In / Register</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Shopping</h4>
+        <ul>
+          <li><a href="cart.html">Shopping Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="product.html">Featured Product</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Let Us Help You</h4>
+        <ul>
+          <li><a href="help.html">Help Center &amp; FAQ</a></li>
+          <li><a href="about.html#shipping">Shipping &amp; Delivery</a></li>
+          <li><a href="about.html#returns">Returns &amp; Replacements</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ShopSphere E-Commerce Project &mdash; Pure HTML5 &amp; CSS3 Coursework.</p>
+    </div>
+  </footer>
+</body>
+</html>
