@@ -1,6 +1,6 @@
-# ShopSphere — Pure HTML5 & CSS3 E-Commerce Website
+# ShopSphere — E-Commerce Website
 
-A multi-page, responsive e-commerce web project modeled after Amazon's navigation, catalog layout, product detail view, shopping cart, checkout, order-tracking, wish list, and help flows. Built **strictly with HTML5 and CSS3 (zero JavaScript)** so it runs offline in any browser directly via `index.html`.
+A multi-page, responsive e-commerce web application built with HTML5 and CSS3 featuring product browsing, detailed product pages, shopping cart, checkout, order tracking, wish list, and help center flows.
 
 ## Folder Structure
 
@@ -15,7 +15,7 @@ shopsphere-ecommerce/
 ├── orders.html         # Returns & Orders history with CSS status filter tabs & mobile sidebar drawer
 ├── wishlist.html       # Saved Wish List items with stock badges and quick cart links
 ├── help.html           # Help Center & FAQ page with native <details>/<summary> accordions
-├── about.html          # About ShopSphere, FastFree shipping, 7-day returns & student perks
+├── about.html          # About ShopSphere, FastFree shipping, 7-day returns & member perks
 ├── css/
 │   └── style.css       # Shared stylesheet (custom properties, Grid, Flexbox, print & reduced-motion media queries)
 ├── assets/             # Offline-ready vector SVG product illustrations & favicon.svg
