@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ShopSphere icon">
+  <rect width="64" height="64" rx="14" fill="#131921"/>
+  <path d="M18 22h28l-3 24H21L18 22z" fill="none" stroke="#febd69" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M24 22v-3a8 8 0 0 1 16 0v3" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M24 52c5 3.5 11 3.5 16 0" fill="none" stroke="#febd69" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
