@@ -68,16 +68,16 @@
       <section class="cart-panel" aria-label="Shopping cart items">
         <div class="cart-header">
           <h1>Shopping Cart</h1>
-          <span style="font-size:0.86rem; color:#565959;">Price</span>
+          <span class="cart-price-col">Price</span>
         </div>
 
         <article class="cart-item">
           <a href="product.html" class="cart-item-img"><img src="assets/headphones.svg" alt="SonicWave Headphones"></a>
           <div class="cart-item-details">
-            <h3><a href="product.html" style="color:#0f1111;">SonicWave Pro Wireless Active Noise-Canceling Headphones (Midnight Black)</a></h3>
+            <h3><a href="product.html" class="cart-item-link">SonicWave Pro Wireless Active Noise-Canceling Headphones (Midnight Black)</a></h3>
             <p class="badge-stock">In Stock</p>
             <p class="meta">Eligible for FREE FastFree Shipping &bull; 1-Year Warranty</p>
-            <label style="font-size:0.8rem; display:inline-flex; align-items:center; gap:5px; margin-top:4px;"><input type="checkbox"> This will be a gift</label>
+            <label class="cart-gift-label"><input type="checkbox"> This will be a gift</label>
             <div class="cart-item-controls">
               <select class="qty-select" aria-label="Quantity for headphones">
                 <option selected>Qty: 1</option>
@@ -94,7 +94,7 @@
         <article class="cart-item">
           <a href="products.html" class="cart-item-img"><img src="assets/keyboard.svg" alt="KeyCraft Mechanical Keyboard"></a>
           <div class="cart-item-details">
-            <h3><a href="products.html" style="color:#0f1111;">KeyCraft TKL Wireless Mechanical Keyboard, Hot-Swap Tactile Switches</a></h3>
+            <h3><a href="products.html" class="cart-item-link">KeyCraft TKL Wireless Mechanical Keyboard, Hot-Swap Tactile Switches</a></h3>
             <p class="badge-stock">In Stock</p>
             <p class="meta">Eligible for FREE FastFree Shipping</p>
             <div class="cart-item-controls">
@@ -112,7 +112,7 @@
         <article class="cart-item">
           <a href="products.html" class="cart-item-img"><img src="assets/backpack.svg" alt="Nomad Laptop Backpack"></a>
           <div class="cart-item-details">
-            <h3><a href="products.html" style="color:#0f1111;">Nomad 28L Water-Resistant Campus Laptop Backpack (Teal Green)</a></h3>
+            <h3><a href="products.html" class="cart-item-link">Nomad 28L Water-Resistant Campus Laptop Backpack (Teal Green)</a></h3>
             <p class="badge-stock">In Stock</p>
             <p class="meta">Eligible for FREE FastFree Shipping</p>
             <div class="cart-item-controls">
@@ -135,10 +135,10 @@
       <!-- Right: Order Summary Box -->
       <aside class="cart-summary" aria-label="Cart summary">
         <div class="delivery-bar">&#10004; Your order is eligible for FREE Delivery!</div>
-        <div style="font-size:1.12rem;">Subtotal (3 items): <strong>&#8377;7,447.00</strong></div>
-        <label style="font-size:0.84rem; display:flex; align-items:center; gap:6px;"><input type="checkbox"> This order contains a gift</label>
+        <div class="cart-summary-subtotal">Subtotal (3 items): <strong>&#8377;7,447.00</strong></div>
+        <label class="cart-summary-gift"><input type="checkbox"> This order contains a gift</label>
         <a href="checkout.html" class="btn btn-primary btn-block">Proceed to Buy</a>
-        <div style="font-size:0.78rem; color:#565959; border-top:1px solid #e3e6e6; padding-top:10px;">
+        <div class="cart-summary-note">
           Safe and secure payments. Easy 7-day returns. 100% Authentic products.
         </div>
       </aside>
