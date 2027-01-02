@@ -2692,6 +2692,28 @@ main {
   gap: 8px;
 }
 
+
+/* Hover & Focus Polish */
+.cat-card,
+.order-card,
+.info-card {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.cat-card:hover,
+.order-card:hover,
+.info-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.filter-pill:focus-visible,
+.swatch-label:focus-visible,
+.pdp-thumb:focus-visible,
+.faq-item summary:focus-visible {
+  outline: 2px solid var(--accent-amber-hover);
+  outline-offset: 2px;
+}
+
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
@@ -2795,8 +2817,8 @@ main {
 
   .order-card-actions {
     grid-column: 1 / -1;
-    display: flex;
-    gap: 8px;
+    flex-direction: row;
+    flex-wrap: wrap;
   }
 
   .promo-banner {
